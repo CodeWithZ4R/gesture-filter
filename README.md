@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35967422/README.md)
 # Gesture Filter
 
 **Five live webcam effects you can perform with your hands.**
